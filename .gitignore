@@ -1,0 +1,5 @@
+.idea
+aoc/**/day*/input.txt
+
+exercism/**/build
+exercism/**/.gradle
